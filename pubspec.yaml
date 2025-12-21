@@ -1,5 +1,5 @@
 name: brain_storm_quiz
-description: "A new Flutter project."
+description: "Brainstorm Quiz Puzzle is a fun and challenging word quiz game that boosts vocabulary and brain power."
 # The following line prevents the package from being accidentally published to
 # pub.dev using `flutter pub publish`. This is preferred for private packages.
 publish_to: 'none' # Remove this line if you wish to publish to pub.dev
@@ -34,6 +34,7 @@ dependencies:
   # The following adds the Cupertino Icons font to your application.
   # Use with the CupertinoIcons class for iOS style icons.
   cupertino_icons: ^1.0.8
+  flutter_launcher_icons: ^0.14.4
   confetti: ^0.8.0
 
 dev_dependencies:
@@ -61,7 +62,13 @@ flutter:
   # To add assets to your application, add an assets section, like this:
   assets:
   - assets/riddles.json
+  - assets/app_icon.png
   #   - images/a_dot_ham.jpeg
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/app_icon.png"
 
   # An image asset can refer to one or more resolution-specific "variants", see
   # https://flutter.dev/to/resolution-aware-images
